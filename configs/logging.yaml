@@ -1,0 +1,38 @@
+# Logging Configuration
+# Set LOG_LEVEL environment variable to override: DEBUG, INFO, WARN, ERROR
+
+# Default logging level
+default_level: "INFO"
+
+# Environment-specific configurations
+environments:
+  development:
+    level: "DEBUG"
+    format: "json"
+    output: "stdout"
+    
+  staging:
+    level: "INFO"
+    format: "json"
+    output: "stdout"
+    
+  production:
+    level: "WARN"
+    format: "json"
+    output: "stdout"
+
+# Log fields to include in all log entries
+global_fields:
+  service: "jee-doubt-solver-backend"
+  version: "1.0.0"
+
+# Request logging configuration
+request_logging:
+  enabled: true
+  include_headers: false  # Set to true to log request headers
+  include_body: false     # Set to true to log request body (be careful with sensitive data)
+  mask_sensitive_fields:
+    - "password"
+    - "otp"
+    - "access_token"
+    - "session_id" 

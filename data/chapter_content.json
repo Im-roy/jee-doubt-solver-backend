@@ -1,0 +1,340 @@
+{
+  "11": {
+    "physics": {
+      "ch_motion_straight_line": {
+        "chapter_id": "ch_motion_straight_line",
+        "class": "11",
+        "subject": "physics",
+        "name": "Motion in a Straight Line",
+        "content": {
+          "overview": "Motion in a straight line is the foundation of kinematics. This chapter covers the fundamental concepts of motion including displacement, velocity, acceleration, and their relationships through various equations of motion. Students will learn to analyze one-dimensional motion using graphs and mathematical equations.",
+          "key_concepts": [
+            "Displacement vs Distance",
+            "Average and Instantaneous Velocity",
+            "Average and Instantaneous Acceleration",
+            "Equations of Motion",
+            "Graphical Analysis",
+            "Free Fall Motion"
+          ],
+          "formulas": [
+            {
+              "name": "First Equation of Motion",
+              "formula": "v = u + at",
+              "description": "Final velocity equals initial velocity plus acceleration times time"
+            },
+            {
+              "name": "Second Equation of Motion",
+              "formula": "s = ut + ½at²",
+              "description": "Displacement equals initial velocity times time plus half acceleration times time squared"
+            },
+            {
+              "name": "Third Equation of Motion",
+              "formula": "v² = u² + 2as",
+              "description": "Final velocity squared equals initial velocity squared plus two times acceleration times displacement"
+            },
+            {
+              "name": "Average Velocity",
+              "formula": "v_avg = (v + u) / 2",
+              "description": "Average velocity equals sum of final and initial velocities divided by two"
+            }
+          ],
+          "examples": [
+            {
+              "question": "A car starts from rest and accelerates uniformly at 2 m/s² for 10 seconds. Find the final velocity and displacement.",
+              "solution": "Given: u = 0 m/s, a = 2 m/s², t = 10 s\n\nUsing v = u + at:\nv = 0 + (2 × 10) = 20 m/s\n\nUsing s = ut + ½at²:\ns = 0 + ½(2 × 10²) = 100 m\n\nFinal velocity = 20 m/s, Displacement = 100 m",
+              "explanation": "This example demonstrates the use of first and second equations of motion. Since the car starts from rest, initial velocity is zero. We first find final velocity using v = u + at, then use this to find displacement."
+            },
+            {
+              "question": "A ball is thrown upward with an initial velocity of 20 m/s. How high will it go? (Take g = 10 m/s²)",
+              "solution": "Given: u = 20 m/s, v = 0 m/s (at highest point), a = -10 m/s²\n\nUsing v² = u² + 2as:\n0 = 20² + 2(-10)s\n0 = 400 - 20s\n20s = 400\ns = 20 m\n\nThe ball will reach a height of 20 meters.",
+              "explanation": "At the highest point, the ball's velocity becomes zero. We use the third equation of motion with negative acceleration due to gravity. The negative sign indicates upward motion against gravity."
+            }
+          ],
+          "practice_questions": [
+            {
+              "id": "pq_001",
+              "question": "Which of the following is a vector quantity?",
+              "options": [
+                "Distance",
+                "Displacement", 
+                "Speed",
+                "Time"
+              ],
+              "correct_answer": "Displacement",
+              "explanation": "Displacement is a vector quantity because it has both magnitude and direction. Distance, speed, and time are scalar quantities as they only have magnitude."
+            },
+            {
+              "id": "pq_002",
+              "question": "A particle moves with constant acceleration. If its velocity changes from 10 m/s to 20 m/s in 5 seconds, the acceleration is:",
+              "options": [
+                "1 m/s²",
+                "2 m/s²",
+                "3 m/s²",
+                "4 m/s²"
+              ],
+              "correct_answer": "2 m/s²",
+              "explanation": "Using a = (v - u)/t = (20 - 10)/5 = 10/5 = 2 m/s²"
+            },
+            {
+              "id": "pq_003",
+              "question": "The slope of velocity-time graph gives:",
+              "options": [
+                "Displacement",
+                "Velocity",
+                "Acceleration",
+                "Distance"
+              ],
+              "correct_answer": "Acceleration",
+              "explanation": "The slope of velocity-time graph represents the rate of change of velocity, which is acceleration. Slope = Δv/Δt = acceleration."
+            }
+          ],
+          "summary": "Motion in a straight line introduces the fundamental concepts of kinematics. Key takeaways include understanding the difference between scalar and vector quantities, mastering the three equations of motion, and learning to interpret motion graphs. The chapter provides the foundation for more complex motion analysis in two and three dimensions."
+        },
+        "metadata": {
+          "difficulty_level": "Beginner",
+          "estimated_time": "4-5 hours",
+          "prerequisites": [
+            "Basic algebra",
+            "Understanding of units and measurements",
+            "Concept of time and space"
+          ],
+          "related_chapters": [
+            "ch_motion_plane",
+            "ch_laws_of_motion",
+            "ch_work_energy_power"
+          ]
+        }
+      },
+      "ch_laws_of_motion": {
+        "chapter_id": "ch_laws_of_motion",
+        "class": "11",
+        "subject": "physics",
+        "name": "Laws of Motion",
+        "content": {
+          "overview": "Newton's Laws of Motion form the cornerstone of classical mechanics. This chapter explores the three fundamental laws that govern the motion of objects and introduces concepts like force, mass, inertia, and momentum. Students will learn to apply these laws to solve various problems involving forces and motion.",
+          "key_concepts": [
+            "Newton's First Law (Law of Inertia)",
+            "Newton's Second Law (F = ma)",
+            "Newton's Third Law (Action-Reaction)",
+            "Types of Forces",
+            "Free Body Diagrams",
+            "Momentum and Impulse"
+          ],
+          "formulas": [
+            {
+              "name": "Newton's Second Law",
+              "formula": "F = ma",
+              "description": "Force equals mass times acceleration"
+            },
+            {
+              "name": "Weight",
+              "formula": "W = mg",
+              "description": "Weight equals mass times gravitational acceleration"
+            },
+            {
+              "name": "Momentum",
+              "formula": "p = mv",
+              "description": "Momentum equals mass times velocity"
+            },
+            {
+              "name": "Impulse",
+              "formula": "J = FΔt = Δp",
+              "description": "Impulse equals force times time interval, which equals change in momentum"
+            }
+          ],
+          "examples": [
+            {
+              "question": "A 2 kg block is pushed with a force of 10 N on a frictionless surface. Find the acceleration.",
+              "solution": "Given: m = 2 kg, F = 10 N\n\nUsing F = ma:\n10 = 2a\na = 10/2 = 5 m/s²\n\nThe acceleration is 5 m/s².",
+              "explanation": "This is a direct application of Newton's second law. Since there's no friction, the net force equals the applied force. We rearrange F = ma to find acceleration."
+            },
+            {
+              "question": "A car of mass 1000 kg moving at 20 m/s is brought to rest in 5 seconds. Find the average force applied.",
+              "solution": "Given: m = 1000 kg, u = 20 m/s, v = 0 m/s, t = 5 s\n\nFirst find acceleration: a = (v - u)/t = (0 - 20)/5 = -4 m/s²\n\nUsing F = ma: F = 1000 × (-4) = -4000 N\n\nThe average force is 4000 N in the opposite direction of motion.",
+              "explanation": "We first calculate the deceleration (negative acceleration) using the change in velocity over time, then apply Newton's second law to find the force."
+            }
+          ],
+          "practice_questions": [
+            {
+              "id": "pq_004",
+              "question": "According to Newton's first law, an object will remain at rest or in uniform motion unless acted upon by:",
+              "options": [
+                "A net external force",
+                "Gravity",
+                "Friction",
+                "Any force"
+              ],
+              "correct_answer": "A net external force",
+              "explanation": "Newton's first law states that an object will remain at rest or in uniform motion unless acted upon by a net external force. This is the law of inertia."
+            },
+            {
+              "id": "pq_005",
+              "question": "If the mass of an object is doubled while keeping the force constant, the acceleration will:",
+              "options": [
+                "Double",
+                "Halve",
+                "Remain the same",
+                "Become zero"
+              ],
+              "correct_answer": "Halve",
+              "explanation": "According to F = ma, if mass doubles and force remains constant, acceleration must halve to maintain the equality."
+            }
+          ],
+          "summary": "Newton's Laws of Motion provide the fundamental framework for understanding how forces affect motion. The first law introduces the concept of inertia, the second law quantifies the relationship between force and acceleration, and the third law explains the nature of forces as interactions between objects. These laws are essential for analyzing all types of mechanical systems."
+        },
+        "metadata": {
+          "difficulty_level": "Intermediate",
+          "estimated_time": "5-6 hours",
+          "prerequisites": [
+            "Motion in a straight line",
+            "Basic trigonometry",
+            "Understanding of vectors"
+          ],
+          "related_chapters": [
+            "ch_motion_straight_line",
+            "ch_work_energy_power",
+            "ch_system_particles_rotation"
+          ]
+        }
+      }
+    },
+    "chemistry": {
+      "ch_basic_concepts": {
+        "chapter_id": "ch_basic_concepts",
+        "class": "11",
+        "subject": "chemistry",
+        "name": "Some Basic Concepts of Chemistry",
+        "content": {
+          "overview": "This chapter introduces the fundamental concepts of chemistry including matter, atoms, molecules, and the mole concept. Students will learn about chemical laws, atomic and molecular masses, and stoichiometric calculations that form the basis of all chemical reactions.",
+          "key_concepts": [
+            "Matter and its Classification",
+            "Atoms and Molecules",
+            "Chemical Laws",
+            "Mole Concept",
+            "Atomic and Molecular Mass",
+            "Stoichiometry"
+          ],
+          "formulas": [
+            {
+              "name": "Mole Formula",
+              "formula": "n = m/M",
+              "description": "Number of moles equals mass divided by molar mass"
+            },
+            {
+              "name": "Molarity",
+              "formula": "M = n/V",
+              "description": "Molarity equals number of moles divided by volume in liters"
+            },
+            {
+              "name": "Percentage Composition",
+              "formula": "% = (Mass of element / Mass of compound) × 100",
+              "description": "Percentage of an element in a compound"
+            }
+          ],
+          "examples": [
+            {
+              "question": "Calculate the number of moles in 18 grams of water (H₂O).",
+              "solution": "Given: Mass of water = 18 g\nMolar mass of H₂O = 2(1) + 16 = 18 g/mol\n\nUsing n = m/M:\nn = 18/18 = 1 mole\n\nThere is 1 mole of water in 18 grams.",
+              "explanation": "We first calculate the molar mass of water by adding the atomic masses of hydrogen (1) and oxygen (16), then use the mole formula to find the number of moles."
+            }
+          ],
+          "practice_questions": [
+            {
+              "id": "pq_006",
+              "question": "Which of the following represents one mole of a substance?",
+              "options": [
+                "6.02 × 10²³ atoms",
+                "6.02 × 10²² atoms",
+                "6.02 × 10²⁴ atoms",
+                "6.02 × 10²¹ atoms"
+              ],
+              "correct_answer": "6.02 × 10²³ atoms",
+              "explanation": "One mole of any substance contains Avogadro's number of particles, which is 6.02 × 10²³."
+            }
+          ],
+          "summary": "This chapter establishes the foundation of chemistry by introducing essential concepts like the mole, atomic structure, and chemical laws. Understanding these basics is crucial for all advanced topics in chemistry."
+        },
+        "metadata": {
+          "difficulty_level": "Beginner",
+          "estimated_time": "4-5 hours",
+          "prerequisites": [
+            "Basic mathematics",
+            "Understanding of units"
+          ],
+          "related_chapters": [
+            "ch_structure_atom",
+            "ch_classification_elements"
+          ]
+        }
+      }
+    }
+  },
+  "12": {
+    "physics": {
+      "ch_electric_charges_fields": {
+        "chapter_id": "ch_electric_charges_fields",
+        "class": "12",
+        "subject": "physics",
+        "name": "Electric Charges and Fields",
+        "content": {
+          "overview": "This chapter introduces the fundamental concepts of electric charges, Coulomb's law, and electric fields. Students will learn about the nature of electric charges, how they interact, and how electric fields are created and represented.",
+          "key_concepts": [
+            "Electric Charges",
+            "Coulomb's Law",
+            "Electric Field",
+            "Electric Field Lines",
+            "Electric Dipole",
+            "Gauss's Law"
+          ],
+          "formulas": [
+            {
+              "name": "Coulomb's Law",
+              "formula": "F = k(q₁q₂)/r²",
+              "description": "Force between two point charges is proportional to the product of charges and inversely proportional to the square of distance"
+            },
+            {
+              "name": "Electric Field",
+              "formula": "E = F/q₀ = kQ/r²",
+              "description": "Electric field strength equals force per unit positive charge"
+            }
+          ],
+          "examples": [
+            {
+              "question": "Two point charges of +2μC and -3μC are placed 10 cm apart. Find the force between them.",
+              "solution": "Given: q₁ = +2μC = 2×10⁻⁶ C, q₂ = -3μC = -3×10⁻⁶ C, r = 10 cm = 0.1 m\n\nUsing F = k(q₁q₂)/r²:\nF = 9×10⁹ × (2×10⁻⁶ × -3×10⁻⁶) / (0.1)²\nF = 9×10⁹ × (-6×10⁻¹²) / 0.01\nF = -5.4×10⁻³ N\n\nThe force is 5.4×10⁻³ N (attractive, negative sign indicates attraction).",
+              "explanation": "We convert microcoulombs to coulombs and centimeters to meters, then apply Coulomb's law. The negative sign indicates an attractive force between unlike charges."
+            }
+          ],
+          "practice_questions": [
+            {
+              "id": "pq_007",
+              "question": "Electric field lines:",
+              "options": [
+                "Always start from positive charges",
+                "Always end at negative charges",
+                "Never cross each other",
+                "All of the above"
+              ],
+              "correct_answer": "All of the above",
+              "explanation": "Electric field lines have specific properties: they start from positive charges, end at negative charges, and never cross each other."
+            }
+          ],
+          "summary": "Electric Charges and Fields introduces the fundamental principles of electrostatics. Understanding Coulomb's law and electric fields is essential for advanced topics in electromagnetism."
+        },
+        "metadata": {
+          "difficulty_level": "Intermediate",
+          "estimated_time": "5-6 hours",
+          "prerequisites": [
+            "Basic trigonometry",
+            "Vector concepts",
+            "Understanding of forces"
+          ],
+          "related_chapters": [
+            "ch_electrostatic_potential_capacitance",
+            "ch_current_electricity"
+          ]
+        }
+      }
+    }
+  }
+}

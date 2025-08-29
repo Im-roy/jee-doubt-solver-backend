@@ -1,0 +1,453 @@
+{
+    "11": {
+        "physics": [
+            {
+                "id": "ch_physical_world",
+                "name": "Physical World",
+                "short_description": "Understand the scope and excitement of physics"
+            },
+            {
+                "id": "ch_units_measurements",
+                "name": "Units and Measurements",
+                "short_description": "Learn SI units, errors, and significant figures"
+            },
+            {
+                "id": "ch_motion_straight_line",
+                "name": "Motion in a Straight Line",
+                "short_description": "Study motion, speed, velocity, and graphs"
+            },
+            {
+                "id": "ch_motion_plane",
+                "name": "Motion in a Plane",
+                "short_description": "Understand 2D motion and projectile concepts"
+            },
+            {
+                "id": "ch_laws_of_motion",
+                "name": "Laws of Motion",
+                "short_description": "Explore Newton’s laws and free body diagrams"
+            },
+            {
+                "id": "ch_work_energy_power",
+                "name": "Work, Energy and Power",
+                "short_description": "Apply energy conservation and power calculations"
+            },
+            {
+                "id": "ch_system_particles_rotation",
+                "name": "System of Particles and Rotational Motion",
+                "short_description": "Learn torque, moment of inertia, and angular momentum"
+            },
+            {
+                "id": "ch_gravitation",
+                "name": "Gravitation",
+                "short_description": "Study gravity, orbits, and satellite motion"
+            },
+            {
+                "id": "ch_mechanical_properties_solids",
+                "name": "Mechanical Properties of Solids",
+                "short_description": "Understand stress, strain, and elasticity"
+            },
+            {
+                "id": "ch_mechanical_properties_fluids",
+                "name": "Mechanical Properties of Fluids",
+                "short_description": "Explore pressure, buoyancy, and Bernoulli’s principle"
+            },
+            {
+                "id": "ch_thermal_properties_matter",
+                "name": "Thermal Properties of Matter",
+                "short_description": "Study heat, expansion, and thermal conductivity"
+            },
+            {
+                "id": "ch_thermodynamics",
+                "name": "Thermodynamics",
+                "short_description": "Master laws of thermodynamics and internal energy"
+            },
+            {
+                "id": "ch_kinetic_theory",
+                "name": "Kinetic Theory",
+                "short_description": "Understand gas laws, molecular speeds and energy"
+            },
+            {
+                "id": "ch_oscillations",
+                "name": "Oscillations",
+                "short_description": "Study SHM, energy in oscillation, and damping"
+            },
+            {
+                "id": "ch_waves",
+                "name": "Waves",
+                "short_description": "Explore sound waves, Doppler effect and resonance"
+            }
+        ],
+        "chemistry": [
+            {
+                "id": "ch_basic_concepts",
+                "name": "Some Basic Concepts of Chemistry",
+                "short_description": "Understand mole concept, laws of chemical combination"
+            },
+            {
+                "id": "ch_structure_atom",
+                "name": "Structure of Atom",
+                "short_description": "Explore atomic models, quantum numbers and orbitals"
+            },
+            {
+                "id": "ch_classification_elements",
+                "name": "Classification of Elements and Periodicity",
+                "short_description": "Study modern periodic table and trends"
+            },
+            {
+                "id": "ch_chemical_bonding",
+                "name": "Chemical Bonding and Molecular Structure",
+                "short_description": "Understand types of bonds, shapes and hybridisation"
+            },
+            {
+                "id": "ch_states_matter",
+                "name": "States of Matter: Gases and Liquids",
+                "short_description": "Explore gas laws, kinetic theory and intermolecular forces"
+            },
+            {
+                "id": "ch_thermodynamics",
+                "name": "Thermodynamics",
+                "short_description": "Apply energy changes in chemical reactions"
+            },
+            {
+                "id": "ch_equilibrium",
+                "name": "Equilibrium",
+                "short_description": "Study dynamic equilibrium, Le Chatelier’s principle and pH"
+            },
+            {
+                "id": "ch_redox_reactions",
+                "name": "Redox Reactions",
+                "short_description": "Understand oxidation-reduction and balancing techniques"
+            },
+            {
+                "id": "ch_hydrogen",
+                "name": "Hydrogen",
+                "short_description": "Learn properties, compounds and heavy water"
+            },
+            {
+                "id": "ch_s_block",
+                "name": "The s-Block Element",
+                "short_description": "Study alkali and alkaline earth metals"
+            },
+            {
+                "id": "ch_some_p_block",
+                "name": "Some p-Block Elements",
+                "short_description": "Explore group 13 and 14 elements"
+            },
+            {
+                "id": "ch_organic_chemistry_basics",
+                "name": "Organic Chemistry – Some Basic Principles and Techniques",
+                "short_description": "Master IUPAC naming, reaction mechanisms and isomerism"
+            },
+            {
+                "id": "ch_hydrocarbons",
+                "name": "Hydrocarbons",
+                "short_description": "Study alkanes, alkenes, alkynes and aromatic compounds"
+            },
+            {
+                "id": "ch_environmental_chemistry",
+                "name": "Environmental Chemistry",
+                "short_description": "Understand pollution, ozone depletion and green chemistry"
+            }
+        ],
+        "mathematics": [
+            {
+                "id": "ch_sets",
+                "name": "Sets",
+                "short_description": "Learn Venn diagrams and basic set operations"
+            },
+            {
+                "id": "ch_relations_functions",
+                "name": "Relations and Functions",
+                "short_description": "Understand mappings, domain and range"
+            },
+            {
+                "id": "ch_trigonometric_functions",
+                "name": "Trigonometric Functions",
+                "short_description": "Master identities, transformations and formulas"
+            },
+            {
+                "id": "ch_principle_mathematical_induction",
+                "name": "Principle of Mathematical Induction",
+                "short_description": "Use induction for proving mathematical statements"
+            },
+            {
+                "id": "ch_complex_numbers",
+                "name": "Complex Numbers and Quadratic Equations",
+                "short_description": "Solve using iota, modulus and roots of equations"
+            },
+            {
+                "id": "ch_linear_inequalities",
+                "name": "Linear Inequalities",
+                "short_description": "Understand algebraic and graphical solutions"
+            },
+            {
+                "id": "ch_permutations_combinations",
+                "name": "Permutations and Combinations",
+                "short_description": "Solve counting problems using logic and formulae"
+            },
+            {
+                "id": "ch_binomial_theorem",
+                "name": "Binomial Theorem",
+                "short_description": "Expand expressions and find coefficients efficiently"
+            },
+            {
+                "id": "ch_sequences_series",
+                "name": "Sequences and Series",
+                "short_description": "Master AP, GP and special series"
+            },
+            {
+                "id": "ch_straight_lines",
+                "name": "Straight Lines",
+                "short_description": "Understand slope, equations and geometry of lines"
+            },
+            {
+                "id": "ch_conic_sections",
+                "name": "Conic Sections",
+                "short_description": "Explore circles, ellipses, parabolas and hyperbolas"
+            },
+            {
+                "id": "ch_intro_3d_geometry",
+                "name": "Introduction to 3D Geometry",
+                "short_description": "Study direction ratios, cosines and line equations"
+            },
+            {
+                "id": "ch_limits_derivatives",
+                "name": "Limits and Derivatives",
+                "short_description": "Learn basics of calculus and differentiation"
+            },
+            {
+                "id": "ch_math_statistics",
+                "name": "Statistics",
+                "short_description": "Use mean, median, mode and variance"
+            },
+            {
+                "id": "ch_probability",
+                "name": "Probability",
+                "short_description": "Understand sample space, events and Bayes' theorem"
+            }
+        ]
+    },
+    "12": {
+        "physics": [
+            {
+                "id": "ch_electric_charges",
+                "name": "Electric Charges and Fields",
+                "short_description": "Explore electric field, flux and Coulomb’s law"
+            },
+            {
+                "id": "ch_electrostatic_potential",
+                "name": "Electrostatic Potential and Capacitance",
+                "short_description": "Understand potential energy, capacitors and dielectrics"
+            },
+            {
+                "id": "ch_current_electricity",
+                "name": "Current Electricity",
+                "short_description": "Study Ohm’s law, resistors and Kirchoff's rules"
+            },
+            {
+                "id": "ch_moving_charges",
+                "name": "Moving Charges and Magnetism",
+                "short_description": "Learn magnetic effects of current and force on charges"
+            },
+            {
+                "id": "ch_magnetism_matter",
+                "name": "Magnetism and Matter",
+                "short_description": "Explore magnetic materials and Earth's magnetism"
+            },
+            {
+                "id": "ch_electromagnetic_induction",
+                "name": "Electromagnetic Induction",
+                "short_description": "Study Faraday’s law, eddy currents and Lenz's law"
+            },
+            {
+                "id": "ch_alternating_current",
+                "name": "Alternating Current",
+                "short_description": "Understand AC circuits, phasors and resonance"
+            },
+            {
+                "id": "ch_electromagnetic_waves",
+                "name": "Electromagnetic Waves",
+                "short_description": "Learn about the EM spectrum and wave propagation"
+            },
+            {
+                "id": "ch_ray_optics",
+                "name": "Ray Optics and Optical Instruments",
+                "short_description": "Explore reflection, refraction, lenses and instruments"
+            },
+            {
+                "id": "ch_wave_optics",
+                "name": "Wave Optics",
+                "short_description": "Understand interference, diffraction and polarization"
+            },
+            {
+                "id": "ch_dual_nature",
+                "name": "Dual Nature of Radiation and Matter",
+                "short_description": "Study photoelectric effect and de Broglie waves"
+            },
+            {
+                "id": "ch_atoms",
+                "name": "Atoms",
+                "short_description": "Explore atomic models and spectra"
+            },
+            {
+                "id": "ch_nuclei",
+                "name": "Nuclei",
+                "short_description": "Understand radioactivity, nuclear fission and fusion"
+            },
+            {
+                "id": "ch_semiconductors",
+                "name": "Semiconductor Electronics",
+                "short_description": "Study diodes, transistors and logic gates"
+            }
+        ],
+        "chemistry": [
+            {
+                "id": "ch_solid_state",
+                "name": "The Solid State",
+                "short_description": "Understand crystal lattices, defects and packing"
+            },
+            {
+                "id": "ch_solutions",
+                "name": "Solutions",
+                "short_description": "Explore solubility, concentration and colligative properties"
+            },
+            {
+                "id": "ch_electrochemistry",
+                "name": "Electrochemistry",
+                "short_description": "Study redox cells, EMF and electrolysis"
+            },
+            {
+                "id": "ch_chemical_kinetics",
+                "name": "Chemical Kinetics",
+                "short_description": "Understand rate of reaction and order"
+            },
+            {
+                "id": "ch_surface_chemistry",
+                "name": "Surface Chemistry",
+                "short_description": "Learn about adsorption, colloids and catalysis"
+            },
+            {
+                "id": "ch_isolation_elements",
+                "name": "Isolation of Elements",
+                "short_description": "Understand metallurgy and extraction processes"
+            },
+            {
+                "id": "ch_p_block",
+                "name": "The p-Block Elements",
+                "short_description": "Explore group 15, 16, 17 and 18 elements"
+            },
+            {
+                "id": "ch_d_f_block",
+                "name": "The d- and f-Block Elements",
+                "short_description": "Study transition and inner transition elements"
+            },
+            {
+                "id": "ch_coordination_compounds",
+                "name": "Coordination Compounds",
+                "short_description": "Understand ligands, bonding and isomerism"
+            },
+            {
+                "id": "ch_haloalkanes",
+                "name": "Haloalkanes and Haloarenes",
+                "short_description": "Explore nucleophilic substitution and reactions"
+            },
+            {
+                "id": "ch_alcohols_phenols",
+                "name": "Alcohols, Phenols and Ethers",
+                "short_description": "Study properties and reactions of oxygenated compounds"
+            },
+            {
+                "id": "ch_aldehydes_ketones",
+                "name": "Aldehydes, Ketones and Carboxylic Acids",
+                "short_description": "Understand carbonyl chemistry and nucleophilic addition"
+            },
+            {
+                "id": "ch_amine",
+                "name": "Amines",
+                "short_description": "Learn structure, classification and reactions"
+            },
+            {
+                "id": "ch_biomolecules",
+                "name": "Biomolecules",
+                "short_description": "Explore carbohydrates, proteins and vitamins"
+            },
+            {
+                "id": "ch_polymers",
+                "name": "Polymers",
+                "short_description": "Study classification, properties and uses of polymers"
+            },
+            {
+                "id": "ch_chemistry_everyday",
+                "name": "Chemistry in Everyday Life",
+                "short_description": "Applications in drugs, food and cleansing agents"
+            }
+        ],
+        "mathematics": [
+            {
+                "id": "ch_relations_functions",
+                "name": "Relations and Functions",
+                "short_description": "Understand types of relations and composition of functions"
+            },
+            {
+                "id": "ch_inverse_trigonometry",
+                "name": "Inverse Trigonometric Functions",
+                "short_description": "Study domain, range and graphs"
+            },
+            {
+                "id": "ch_matrices",
+                "name": "Matrices",
+                "short_description": "Understand matrix types, operations and inverses"
+            },
+            {
+                "id": "ch_determinants",
+                "name": "Determinants",
+                "short_description": "Solve using cofactor, adjoint and Cramer's rule"
+            },
+            {
+                "id": "ch_continuity_differentiability",
+                "name": "Continuity and Differentiability",
+                "short_description": "Study derivatives of composite and implicit functions"
+            },
+            {
+                "id": "ch_applications_derivatives",
+                "name": "Application of Derivatives",
+                "short_description": "Learn tangents, maxima-minima and increasing/decreasing"
+            },
+            {
+                "id": "ch_integrals",
+                "name": "Integrals",
+                "short_description": "Understand definite, indefinite integrals and substitution"
+            },
+            {
+                "id": "ch_applications_integrals",
+                "name": "Application of Integrals",
+                "short_description": "Calculate area under curves and between lines"
+            },
+            {
+                "id": "ch_diff_eq",
+                "name": "Differential Equations",
+                "short_description": "Solve first-order linear and separable equations"
+            },
+            {
+                "id": "ch_vectors",
+                "name": "Vectors",
+                "short_description": "Study vector algebra, dot and cross product"
+            },
+            {
+                "id": "ch_3d_geometry",
+                "name": "Three Dimensional Geometry",
+                "short_description": "Understand direction cosines, lines and planes"
+            },
+            {
+                "id": "ch_linear_programming",
+                "name": "Linear Programming",
+                "short_description": "Formulate and solve optimization problems"
+            },
+            {
+                "id": "ch_probability",
+                "name": "Probability",
+                "short_description": "Apply Bayes' theorem and random variable concepts"
+            }
+        ]
+    }
+}
